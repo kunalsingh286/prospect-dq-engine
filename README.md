@@ -50,6 +50,31 @@ End-to-end **MySQL + PySpark (Hive-style Spark SQL)** data quality, ground-truth
 
 ---
 
+## Dashboard Showcase
+
+![KPI Overview](docs/screenshots/01_kpi_overview.png)
+
+<details>
+<summary>View All Dashboard Tabs (DQ Scorecard, Defect Recall & Reconciliation, MySQL vs Spark Parity, Gold Prospects)</summary>
+
+### 1. 16-Rule DQ Scorecard (`raw_companies`, 1M rows)
+![DQ Scorecard](docs/screenshots/02_dq_scorecard.jpg)
+
+### 2. Ground-Truth Defect Recall & CRM Reconciliation
+![Defect Recall and Reconciliation](docs/screenshots/03_defect_recall_reconciliation.png)
+
+### 3. MySQL vs. Spark SQL Parity & Silver Deduplication
+![MySQL vs Spark Parity](docs/screenshots/04_mysql_spark_parity.png)
+![Silver Deduplication Summary](docs/screenshots/05_silver_dedupe_summary.png)
+
+### 4. Top-Scored Gold Prospects & Raw Column Profile
+![Top Gold Prospects](docs/screenshots/06_top_gold_prospects.jpg)
+![Raw Column Profile](docs/screenshots/07_raw_column_profile.png)
+
+</details>
+
+---
+
 ## Repository Structure
 
 ```text
@@ -96,7 +121,8 @@ End-to-end **MySQL + PySpark (Hive-style Spark SQL)** data quality, ground-truth
    chmod +x run_all.sh
    ./run_all.sh
    ```
-4. **Launch Streamlit Scorecard:**
+4. **Launch Streamlit Scorecard locally:**
    ```bash
    streamlit run dashboard/app.py
    ```
+5. **Deploy to Streamlit Community Cloud:** Point a new app at `kunalsingh286/prospect-dq-engine`, branch `main`, main file `dashboard/app.py` (reads lightweight aggregated outputs from `dashboard/data/`).

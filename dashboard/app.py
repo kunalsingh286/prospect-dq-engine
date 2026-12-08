@@ -11,12 +11,16 @@ st.set_page_config(
 )
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "processed"
+FALLBACK_DIR = Path(__file__).resolve().parent / "data"
 
 
 @st.cache_data
 def load_csv(name: str) -> pd.DataFrame | None:
-    path = DATA_DIR / name
-    return pd.read_csv(path) if path.exists() else None
+    for base in (DATA_DIR, FALLBACK_DIR):
+        path = base / name
+        if path.exists():
+            return pd.read_csv(path)
+    return None
 
 
 def main() -> None:
