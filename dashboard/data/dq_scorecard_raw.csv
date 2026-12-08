@@ -1,0 +1,17 @@
+rule_id,rule_name,dimension,severity,total_rows,failing_rows,fail_pct,sample_company_ids,exec_seconds
+R01,Missing Company Name,Completeness,HIGH,1000000,0,0.0,,7.788
+R02,Missing Domain,Completeness,HIGH,1000000,230054,23.01,"64,65,109,123,137",2.821
+R03,Missing Industry,Completeness,MEDIUM,1000000,40325,4.03,"71782,87867,100191,110968,111077",1.359
+R04,Missing Country,Completeness,MEDIUM,1000000,327326,32.73,"30,43,58,74,77",5.36
+R05,Missing Founded Year,Completeness,LOW,1000000,503371,50.34,"7,9,16,27,32",13.382
+R06,Invalid Domain Format,Validity,HIGH,1000000,509,0.05,"5246,7507,12662,14280,15602",1.694
+R07,Invalid LinkedIn URL,Validity,LOW,1000000,0,0.0,,4.673
+R08,Impossible Employee Count,Validity,HIGH,1000000,203247,20.32,"796754,796755,796756,796757,796758",3.681
+R09,Impossible Founded Year,Timeliness,MEDIUM,1000000,1,0.0,410018,0.709
+R10,Exact Duplicate (Domain + Name),Uniqueness,HIGH,1000000,45,0.0,"67063,131889,197221,198815,240809",84.802
+R11,Duplicate Domain (All),Uniqueness,HIGH,1000000,980,0.1,"49270,63761,67063,67212,82416",35.054
+R12,"Near Duplicate (Same Domain, Different Name)",Uniqueness,MEDIUM,1000000,935,0.09,"49270,63761,67212,82416,93067",44.065
+R13,Inconsistent Country Format,Consistency,MEDIUM,1000000,6,0.0,"185869,298438,334337,481097,570198",0.797
+R14,Inconsistent Industry Label,Consistency,MEDIUM,1000000,0,0.0,,1.211
+R15,Size Range vs Employees Mismatch,Consistency,LOW,1000000,203247,20.32,"796754,796755,796756,796757,796758",13.304
+R16,Current Employees Exceed Total,Consistency,LOW,1000000,0,0.0,,1.451

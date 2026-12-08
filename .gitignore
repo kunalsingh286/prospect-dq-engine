@@ -1,5 +1,5 @@
-# Raw and generated datasets
-data/
+# Raw and generated datasets (root only; dashboard/data holds tiny summary CSVs)
+/data/
 
 # Python virtual environment
 .venv/

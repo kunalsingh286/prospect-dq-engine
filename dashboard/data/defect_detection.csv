@@ -1,0 +1,9 @@
+defect_type,injected_count,detected_count,detection_rate_pct
+exact_duplicate,2000,2000.0,100.0
+impossible_size,2000,2000.0,100.0
+impossible_year,2000,2000.0,100.0
+inconsistent_country,4000,4000.0,100.0
+inconsistent_industry,4000,4000.0,100.0
+invalid_domain,3000,3000.0,100.0
+missing_domain,3000,3000.0,100.0
+near_duplicate,3000,3000.0,100.0

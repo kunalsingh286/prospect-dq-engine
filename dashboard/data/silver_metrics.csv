@@ -1,0 +1,2 @@
+raw_total,raw_missing_domain,raw_missing_domain_pct,raw_invalid_domain,valid_domain_rows,duplicates_removed,duplicate_rate_before_pct,duplicate_rate_after_pct,silver_rows,silver_missing_domain,quarantine_rows,elapsed_seconds
+1000000,230054,23.01,509,769437,979,0.1272,0.0,768458,0,230563,31.2

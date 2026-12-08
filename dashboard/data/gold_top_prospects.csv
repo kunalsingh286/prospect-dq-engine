@@ -1,0 +1,41 @@
+std_country,company_id,company_name,norm_domain,std_industry,employees_clean,size_band,company_age,completeness_score,prospect_priority_score,priority_tier,country_rank
+canada,46,alberta health services,albertahealthservices.ca,hospital & health care,18502,Enterprise (501+),18,1.0000,100.00,Tier 1 (High),1
+canada,667,rona,rona.ca,retail,2163,Enterprise (501+),87,1.0000,100.00,Tier 1 (High),2
+canada,872,camh,camh.ca,hospital & health care,1656,Enterprise (501+),28,1.0000,100.00,Tier 1 (High),3
+canada,964,mda,mdacorporation.com,information technology and services,1515,Enterprise (501+),57,1.0000,100.00,Tier 1 (High),4
+canada,1209,"mount sinai hospital, toronto",mountsinai.on.ca,hospital & health care,1229,Enterprise (501+),103,1.0000,100.00,Tier 1 (High),5
+canada,1514,north york general hospital,nygh.on.ca,hospital & health care,996,Enterprise (501+),58,1.0000,100.00,Tier 1 (High),6
+canada,1622,grand river hospital,grandriverhospital.on.ca,hospital & health care,933,Enterprise (501+),131,1.0000,100.00,Tier 1 (High),7
+canada,2001,cibc mellon,cibcmellon.com,financial services,771,Enterprise (501+),30,1.0000,100.00,Tier 1 (High),8
+canada,2042,mackenzie health,mackenziehealth.ca,hospital & health care,754,Enterprise (501+),63,1.0000,100.00,Tier 1 (High),9
+canada,2215,toronto east general hospital,tegh.on.ca,hospital & health care,701,Enterprise (501+),97,1.0000,100.00,Tier 1 (High),10
+india,4,infosys,infosys.com,information technology and services,104752,Enterprise (501+),45,1.0000,100.00,Tier 1 (High),1
+india,76,l&t infotech,lntinfotech.com,information technology and services,12385,Enterprise (501+),29,1.0000,100.00,Tier 1 (High),2
+india,195,mindtree,mindtree.com,information technology and services,5779,Enterprise (501+),27,1.0000,100.00,Tier 1 (High),3
+india,492,shapoorji pallonji & co. ltd.,sp-group.co.in,construction,2713,Enterprise (501+),161,1.0000,100.00,Tier 1 (High),4
+india,554,citibank india,citibank.com,financial services,2482,Enterprise (501+),124,1.0000,100.00,Tier 1 (High),5
+india,753,afcons infrastructure limited,afcons.com,construction,1940,Enterprise (501+),67,1.0000,100.00,Tier 1 (High),6
+india,875,ramco systems,ramco.com,computer software,1651,Enterprise (501+),27,1.0000,100.00,Tier 1 (High),7
+india,1025,janalakshmi financial services,janalakshmi.com,financial services,1436,Enterprise (501+),20,1.0000,100.00,Tier 1 (High),8
+india,1087,edgeverve,edgeverve.com,information technology and services,1355,Enterprise (501+),12,1.0000,100.00,Tier 1 (High),9
+india,1108,bajaj capital ltd,bajajcapital.com,financial services,1335,Enterprise (501+),62,1.0000,100.00,Tier 1 (High),10
+united kingdom,80,sainsbury's,sainsburys.co.uk,retail,12057,Enterprise (501+),157,1.0000,100.00,Tier 1 (High),1
+united kingdom,94,hsbc global banking and markets,hsbcnet.com,financial services,10452,Enterprise (501+),161,1.0000,100.00,Tier 1 (High),2
+united kingdom,113,sage,sage.com,computer software,8682,Enterprise (501+),45,1.0000,100.00,Tier 1 (High),3
+united kingdom,117,old mutual,oldmutual.com,financial services,8247,Enterprise (501+),181,1.0000,100.00,Tier 1 (High),4
+united kingdom,183,nationwide building society,nationwide.co.uk,financial services,6071,Enterprise (501+),180,1.0000,100.00,Tier 1 (High),5
+united kingdom,211,post office,postoffice.co.uk,retail,5340,Enterprise (501+),22,1.0000,100.00,Tier 1 (High),6
+united kingdom,489,standard life,standardlifeaberdeen.com,financial services,2719,Enterprise (501+),201,1.0000,100.00,Tier 1 (High),7
+united kingdom,574,phd,phdmedia.com,marketing and advertising,2441,Enterprise (501+),36,1.0000,100.00,Tier 1 (High),8
+united kingdom,604,financial conduct authority,fca.org.uk,financial services,2377,Enterprise (501+),13,1.0000,100.00,Tier 1 (High),9
+united kingdom,652,clinic,clinic.co.uk,marketing and advertising,2239,Enterprise (501+),43,1.0000,100.00,Tier 1 (High),10
+united states,1,ibm,ibm.com,information technology and services,274047,Enterprise (501+),115,1.0000,100.00,Tier 1 (High),1
+united states,2,cognizant technology solutions,cognizant.com,information technology and services,122031,Enterprise (501+),32,1.0000,100.00,Tier 1 (High),2
+united states,3,microsoft,microsoft.com,computer software,116196,Enterprise (501+),51,1.0000,100.00,Tier 1 (High),3
+united states,5,citi,citigroup.com,financial services,101482,Enterprise (501+),214,1.0000,100.00,Tier 1 (High),4
+united states,6,jpmorgan chase & co.,jpmorganchase.com,financial services,95234,Enterprise (501+),203,1.0000,100.00,Tier 1 (High),5
+united states,13,johnson & johnson,jnj.com,hospital & health care,43985,Enterprise (501+),139,1.0000,100.00,Tier 1 (High),6
+united states,21,american express,americanexpress.com,financial services,34816,Enterprise (501+),176,1.0000,100.00,Tier 1 (High),7
+united states,23,csc,csc.com,information technology and services,32601,Enterprise (501+),67,1.0000,100.00,Tier 1 (High),8
+united states,39,kroger,thekrogerco.com,retail,22257,Enterprise (501+),143,1.0000,100.00,Tier 1 (High),9
+united states,42,h&r block,hrblock.com,retail,21410,Enterprise (501+),71,1.0000,100.00,Tier 1 (High),10

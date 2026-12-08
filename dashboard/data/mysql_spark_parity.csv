@@ -1,0 +1,10 @@
+rule_id,check_name,mysql_count,spark_count,delta
+TOTAL,Total Raw Rows,1000000,1000000,0
+R02,Missing Domain,230054,230054,0
+R03,Missing Industry,40325,40325,0
+R04,Missing Country,327326,327326,0
+R05,Missing Founded Year,503371,503371,0
+R06,Invalid Domain Format,509,509,0
+R08,Impossible Employee Count,203247,203247,0
+R09,Impossible Founded Year,1,1,0
+R11,Duplicate Domain (All),980,979,-1
