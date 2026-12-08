@@ -1,5 +1,7 @@
 # Commercial Prospecting Data Quality & Reconciliation Engine
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://prospect-dq-engine.streamlit.app/) **Live Dashboard:** https://prospect-dq-engine.streamlit.app/
+
 End-to-end **MySQL + PySpark (Hive-style Spark SQL)** data quality, ground-truth defect testing, cross-source CRM reconciliation, and prospect scoring data product built on a `1,000,000`-row sample of the People Data Labs `7.17M` company dataset.
 
 ---
